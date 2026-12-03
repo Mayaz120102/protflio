@@ -63,7 +63,8 @@ const Hero = ({ scrollToSection }) => {
           variants={item}
           className="text-lg sm:text-xl md:text-2xl text-muted max-w-2xl mx-auto"
         >
-          Currently learning FastApi, to create Api
+          Building robust, scalable, and efficient backend solutions with
+          FastAPI and Python. 🚀
         </motion.p>
 
         <motion.div

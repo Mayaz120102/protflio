@@ -25,7 +25,7 @@ const Education = () => {
       degree: "Bachelor of Science in Computer Science",
       institution: "International Islamic University Chittagong",
       location: "Kumira, Shitakunda",
-      period: "2022-Continue",
+      period: "2022-2026",
       description:
         "Focused on software engineering, algorithms, and data structures.",
     },
