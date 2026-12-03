@@ -23,7 +23,7 @@ const Footer = () => {
     <div className="max-w-7xl mx-auto  pt-8 border-t border-gray-700">
       <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
         <p className="text-sm text-gray-500">
-          © 2024 Abrar Mayaz. All rights reserved.
+          © 2026 Abrar Mayaz. All rights reserved.
         </p>
         <div className="flex gap-6 text-sm text-gray-500">
           <button className="hover:text-cyan-400 transition-colors">
